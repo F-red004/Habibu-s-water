@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habibu's Water</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Habibu's Water</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#order">Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero fade-in">
+    <h2>Pure • Fresh • Delivered</h2>
+    <p>Bringing clean water to your home in the DRC.</p>
+    <button onclick="scrollToOrder()">Order Now</button>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about fade-in">
+    <h2>About Us</h2>
+    <p>Habibu’s Water is committed to providing safe and refreshing bottled water to households and businesses across the DRC.</p>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products fade-in">
+    <h2>Our Products</h2>
+    <div class="product-card">
+      <h3>Small Bottle (500ml)</h3>
+      <p>$0.50 each</p>
+    </div>
+    <div class="product-card">
+      <h3>Large Bottle (1.5L)</h3>
+      <p>$1.00 each</p>
+    </div>
+    <div class="product-card">
+      <h3>Water Gallon (20L)</h3>
+      <p>$5.00 each</p>
+    </div>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order" class="order fade-in">
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="text" id="phone" required>
+
+      <label for="product">Select Product:</label>
+      <select id="product" required>
+        <option value="500ml">Small Bottle (500ml)</option>
+        <option value="1.5L">Large Bottle (1.5L)</option>
+        <option value="20L">Water Gallon (20L)</option>
+      </select>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" min="1" value="1" required>
+
+      <button type="submit">Submit Order</button>
+    </form>
+    <p id="confirmation" style="margin-top:15px; font-weight:bold; color:green;"></p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact fade-in">
+    <h2>Contact Us</h2>
+    <p>Phone: +243 XXX XXX XXX</p>
+    <p>Email: info@habibuswater.com</p>
+    <button onclick="openWhatsApp()">Message on WhatsApp</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Habibu’s Water. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
